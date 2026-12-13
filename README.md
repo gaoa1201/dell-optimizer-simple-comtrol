@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dell 电源模式切换器
 
 切换 **Dell Optimizer 电源（散热）模式** 的小工具：优化 / 冷却 / 安静 / 超强性能。
@@ -179,3 +180,6 @@ C:\Program Files\Dell\DellOptimizer\do-cli.exe
 - Windows PowerShell 5.1（系统自带）
 
 > 如果 `do-cli.exe` 不在默认路径，用 `-CliPath` 指定，或设置环境变量 `DO_CLI_PATH`。
+=======
+# dell-optimizer-simple-comtrol
+>>>>>>> da797cfb42bc84208d7d5640d316a215d1f8144b
